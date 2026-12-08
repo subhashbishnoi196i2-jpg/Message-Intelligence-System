@@ -85,12 +85,7 @@ streamlit run app.py
 The app accepts numerical message features and predicts whether a message is spam or legitimate.
 
 ## Live Application
-Streamlit URL: To be added after deployment.
-
-<!-- Add the actual application screenshot here after deployment: ![Streamlit app](screenshots/streamlit_app.png) -->
-
-## Video Explanation
-Video link: To be added after recording.
+Streamlit URL:https://message-intelligence-system-xwbvxs4awqhquccpktjuyn.streamlit.app/
 
 ## Conclusion
 All four classifiers achieved perfect scores on the supplied test split. KNN was selected for deployment by the notebook's tie-breaking rule. These results do not guarantee perfect real-world performance: the same test split was used for model selection and evaluation, and additional independent validation is needed before business use.
